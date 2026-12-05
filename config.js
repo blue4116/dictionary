@@ -1,2 +1,2 @@
-const SUPABASE_URL = "https://uayhovpkzjtqghlklmlm.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_EeD5HQWNNz1dwajJHuZ1pw_xYTeGCFC";
+const SUPABASE_URL = "https://jvcuipxmosfyxwcdwawp.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_X6TAKjPQ1L7Rg1HHnyXXqg_LSjw0gAx";
